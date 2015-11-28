@@ -1,3 +1,3 @@
-Welcome to the CleanupMegafonXml wiki!
+# Welcome to the CleanupMegafonXml wiki!
 
-Тут описание [формата шаблона очистки](CleanupConfig).
+[Описание формата шаблона очистки](CleanupConfig).
